@@ -8,9 +8,9 @@ target_speed: 30
 
 # parameters for PID
 dt: 0.5
-lateral_KP: 5.0
+lateral_KP: 4.0
 lateral_KI: 0.0
-lateral_KD: 0.0
+lateral_KD: 0.1
 longitudinal_KP: 5.0
 longitudinal_KI: 0.0
 longitudinal_KD: 0.0
